@@ -148,7 +148,7 @@ footer{background:var(--ink2);color:#CFE0DB;padding:44px 0;font-size:15px}footer
 <p>Service gratuit, ouvert à tous, séparé de toute activité partisane. Aucune somme d’argent n’est demandée. Nom provisoire, en cours de validation.</p><p><a href="#admin" id="al">Espace relais</a> · <a href="#top">Haut de page</a></p></div></footer>
 <script>
 /* ===== À PERSONNALISER ===== */
-var CONFIG={endpoint:"",/* adresse du script Google (voir LISEZMOI-inscriptions.txt) */whatsapp:"",/* numéro international sans + ni espaces, ex. 221770000000 */email:""};
+var CONFIG={endpoint:"https://script.google.com/macros/s/AKfycbwhE7HWKoSNiJMki4oxz9Y3_BDtSvCBhLqfPbCl1xTTmcZOJoAvbRdePaClW13p7g-PwQ/exec",/* adresse du script Google (voir LISEZMOI-inscriptions.txt) */whatsapp:"",/* numéro international sans + ni espaces, ex. 221770000000 */email:""};
 /* =========================== */
 var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 $$('.tab').forEach(function(t){t.onclick=function(){$$('.tab').forEach(function(x){x.setAttribute('aria-selected',x===t)});$$('form').forEach(function(f){f.classList.remove('on')});$('#f-'+t.dataset.t).classList.add('on');$('#ok').classList.remove('on')}});
